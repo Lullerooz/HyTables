@@ -1,0 +1,97 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+
+  $C.@DecoratedContainer {
+    Anchor: (Width: 1150, Height: 750);
+
+    #Title {
+      Group {
+        Anchor: (Height: 50);
+
+        Label #HeaderTitle {
+          Style: (
+            FontSize: 24,
+            LetterSpacing: 2,
+            RenderUppercase: true,
+            RenderBold: true,
+            TextColor: #ccb588,
+            HorizontalAlignment: Center,
+            VerticalAlignment: Center
+          );
+          Text: "Auction House";
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Top: 10, Left: 15, Right: 15, Bottom: 15);
+
+      Group #ItemRowsBox {
+        FlexWeight: 1;
+        LayoutMode: TopScrolling;
+        Padding: (Top: 20, Bottom: 10, Left: 20);
+        Background: $C.@InputBoxBackground;
+        ScrollbarStyle: $C.@DefaultScrollbarStyle;
+
+        Group #ItemRows {
+            LayoutMode: Top;
+        }
+      }
+
+      Group {
+        Anchor: (Height: 15);
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 50);
+
+        Group {
+            LayoutMode: Left;
+            FlexWeight: 1;
+
+            $C.@SecondaryTextButton #PrevButton {
+                Text: "Previous";
+                Anchor: (Width: 160, Height: 50);
+                Visible: false;
+            }
+
+            $C.@TextButton #MyItemsButton {
+                Text: "My Items";
+                Anchor: (Width: 180, Height: 50, Left: 15);
+            }
+        }
+
+        Group {
+            LayoutMode: Center;
+            FlexWeight: 1;
+
+            $C.@CancelTextButton #CloseButton {
+                Text: "Close";
+                Anchor: (Width: 160, Height: 50);
+            }
+        }
+
+        Group {
+            LayoutMode: Right;
+            FlexWeight: 1;
+
+            $C.@SecondaryTextButton #SortButton {
+                Text: "Newest";
+                Anchor: (Width: 180, Height: 50, Right: 15);
+            }
+
+            $C.@SecondaryTextButton #NextButton {
+                Text: "Next";
+                Anchor: (Width: 160, Height: 50);
+                Visible: false;
+            }
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

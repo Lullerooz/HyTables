@@ -1,0 +1,57 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Padding: (Bottom: 8);
+
+  Group {
+    LayoutMode: Left;
+    Background: $C.@InputBoxBackground;
+    Padding: (Horizontal: 10, Vertical: 8);
+    Anchor: (Height: 70);
+
+    ItemIcon #Icon {
+      Anchor: (Width: 48, Height: 48, Right: 15);
+      HitTestVisible: false;
+    }
+
+    Group {
+      FlexWeight: 1;
+      LayoutMode: Top;
+      Padding: (Top: 4);
+
+      Label #ItemName {
+        Text: "Item Name";
+        Anchor: (Height: 22);
+        Style: (FontSize: 18, TextColor: #ffffff, RenderBold: true);
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 18);
+
+        Label #BuyPrice {
+          Text: "Buy: $100";
+          Style: (FontSize: 14, TextColor: #55FF55);
+        }
+
+        Group { Anchor: (Width: 10); }
+
+        Label #SellPrice {
+          Text: "Sell: $50";
+          Style: (FontSize: 14, TextColor: #FF5555);
+        }
+      }
+    }
+
+    Group {
+      Anchor: (Width: 140);
+      LayoutMode: Center;
+
+      $C.@TextButton #ActionButton {
+        Text: "Shop";
+        Anchor: (Width: 140, Height: 36);
+      }
+    }
+  }
+}

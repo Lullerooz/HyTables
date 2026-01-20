@@ -1,0 +1,44 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Padding: (Bottom: 8);
+
+  Group {
+    LayoutMode: Left;
+    Background: $C.@InputBoxBackground;
+    Padding: (Horizontal: 10, Vertical: 8);
+    Anchor: (Height: 60);
+
+    Button #IconButton {
+      Anchor: (Width: 40, Height: 40, Right: 15);
+
+      TooltipText: "";
+      TextTooltipShowDelay: 0.05;
+      TextTooltipStyle: $C.@DefaultTextTooltipStyle;
+
+      ItemIcon #Icon {
+        Anchor: (Full: 0);
+        HitTestVisible: false;
+      }
+    }
+
+    Group {
+      FlexWeight: 1;
+      LayoutMode: Top;
+      Padding: (Top: 4);
+
+      Label #ItemName {
+        Text: "Item Name";
+        Anchor: (Height: 22);
+        Style: (FontSize: 18, TextColor: #ffffff, RenderBold: true);
+      }
+
+      Label #Amount {
+        Text: "x1";
+        Anchor: (Height: 18);
+        Style: (FontSize: 14, TextColor: #aaaaaa);
+      }
+    }
+  }
+}

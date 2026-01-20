@@ -1,0 +1,41 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Padding: (Bottom: 10);
+
+  Group {
+    LayoutMode: Left;
+    Background: $C.@InputBoxBackground;
+    Padding: (Horizontal: 15, Vertical: 10);
+    Anchor: (Height: 70);
+
+    Group {
+      FlexWeight: 1;
+      LayoutMode: Top;
+      Padding: (Top: 5);
+
+      Label #KitName {
+        Text: "Kit Name";
+        Anchor: (Height: 22);
+        Style: (FontSize: 18, TextColor: #ffffff, RenderBold: true, VerticalAlignment: Center);
+      }
+
+      Label #Status {
+        Text: "Available";
+        Anchor: (Height: 18);
+        Style: (FontSize: 13, TextColor: #96a9be, VerticalAlignment: Center);
+      }
+    }
+
+    Group {
+      Anchor: (Width: 140);
+      LayoutMode: Center;
+
+      $C.@TextButton #ClaimButton {
+        Text: "CLAIM";
+        Anchor: (Width: 130, Height: 36);
+      }
+    }
+  }
+}

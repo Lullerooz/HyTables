@@ -1,0 +1,53 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Padding: (Bottom: 8);
+
+  Group {
+    LayoutMode: Left;
+    Background: $C.@InputBoxBackground;
+    Padding: (Horizontal: 10, Vertical: 10);
+    Anchor: (Height: 80);
+
+    Group {
+      FlexWeight: 1;
+      LayoutMode: Top;
+
+      Label #JobName {
+        Text: "Job Name";
+        Anchor: (Height: 22);
+        Style: (FontSize: 18, TextColor: #ffffff, RenderBold: true);
+      }
+
+      Label #JobDesc {
+        Text: "Description...";
+        Anchor: (Height: 18);
+        Style: (FontSize: 12, TextColor: #aaaaaa);
+      }
+
+      Label #JobRate {
+        Text: "Rate: $0.25 / action";
+        Anchor: (Height: 18);
+        Style: (FontSize: 12, TextColor: #55ff55);
+      }
+    }
+
+    Group {
+      Anchor: (Width: 160);
+      LayoutMode: Center;
+
+      $C.@TextButton #SelectButton {
+        Text: "SELECT";
+        Anchor: (Width: 150, Height: 36);
+        Visible: true;
+      }
+
+      $C.@SecondaryTextButton #SelectedButton {
+        Text: "CURRENT";
+        Anchor: (Width: 150, Height: 36);
+        Visible: false;
+      }
+    }
+  }
+}

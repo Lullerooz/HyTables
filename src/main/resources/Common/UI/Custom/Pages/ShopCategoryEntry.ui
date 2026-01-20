@@ -1,0 +1,35 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Padding: (Bottom: 8);
+
+  Group {
+    LayoutMode: Left;
+    Background: $C.@InputBoxBackground;
+    Padding: (Horizontal: 10, Vertical: 8);
+    Anchor: (Height: 70);
+
+    ItemIcon #Icon {
+      Anchor: (Width: 48, Height: 48, Right: 15);
+      HitTestVisible: false;
+    }
+
+    Group {
+      FlexWeight: 1;
+      LayoutMode: Top;
+      Padding: (Top: 16);
+
+      Label #CatName {
+        Text: "Category Name";
+        Anchor: (Height: 22);
+        Style: (FontSize: 18, TextColor: #ffffff, RenderBold: true);
+      }
+    }
+
+    $C.@TextButton #OpenButton {
+      Text: "Open";
+      Anchor: (Width: 140, Height: 36);
+    }
+  }
+}

@@ -1,0 +1,110 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@DecoratedContainer {
+    Anchor: (Width: 600, Height: 550);
+
+    #Title {
+      Group {
+        Anchor: (Height: 50);
+        Label #HeaderTitle {
+          Style: (FontSize: 22, RenderBold: true, TextColor: #ccb588, HorizontalAlignment: Center, VerticalAlignment: Center);
+          Text: "Transaction";
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Top: 20, Bottom: 20, Left: 20, Right: 20);
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Height: 115, Bottom: 20);
+
+        Group {
+          Anchor: (Width: 95, Height: 95);
+          Background: $C.@InputBoxBackground;
+
+          ItemIcon #ItemIcon {
+            Anchor: (Full: 10);
+            HitTestVisible: false;
+          }
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 40, Bottom: 20);
+
+        $C.@SecondaryTextButton #BtnMinus32 { Text: "-32"; Anchor: (Width: 80, Height: 50, Right: 5); }
+        $C.@SecondaryTextButton #BtnMinus16 { Text: "-16"; Anchor: (Width: 80, Height: 50, Right: 5); }
+        $C.@SecondaryTextButton #BtnMinus1  { Text: "-1";  Anchor: (Width: 68, Height: 50); }
+
+        Group {
+          FlexWeight: 1;
+          LayoutMode: Center;
+          Label #AmountDisplay {
+            Text: "1";
+            Style: (FontSize: 24, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center);
+          }
+        }
+
+        $C.@SecondaryTextButton #BtnPlus1  { Text: "+1";  Anchor: (Width: 68, Height: 50, Right: 5); }
+        $C.@SecondaryTextButton #BtnPlus16 { Text: "+16"; Anchor: (Width: 80, Height: 50, Right: 5); }
+        $C.@SecondaryTextButton #BtnPlus32 { Text: "+32"; Anchor: (Width: 80, Height: 50); }
+      }
+
+      Group {
+        LayoutMode: Top;
+        Anchor: (Height: 90, Bottom: 20);
+      Padding: (Top: 20);
+
+        Label #BuyPrice {
+          Text: "Buy Total: $0";
+          Anchor: (Height: 25);
+          Style: (FontSize: 22, HorizontalAlignment: Center);
+        }
+        Label #SellPrice {
+          Text: "Sell Total: $0";
+          Anchor: (Height: 25);
+          Style: (FontSize: 22, HorizontalAlignment: Center);
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 50);
+
+        Group {
+          FlexWeight: 1;
+          LayoutMode: Center;
+          $C.@TextButton #BuyButton {
+            Text: "BUY";
+            Anchor: (Width: 130, Height: 44);
+          }
+        }
+
+        Group {
+          FlexWeight: 1;
+          LayoutMode: Center;
+          $C.@TextButton #SellButton {
+            Text: "SELL";
+            Anchor: (Width: 130, Height: 44);
+          }
+        }
+      }
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Height: 60, Top: 15);
+        $C.@CancelTextButton #CancelButton {
+          Text: "Back";
+          Anchor: (Width: 170, Height: 44);
+        }
+      }
+    }
+
+    $C.@BackButton {}
+  }
+}

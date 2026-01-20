@@ -1,0 +1,41 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Padding: (Bottom: 10);
+
+  Group {
+    LayoutMode: Left;
+    Background: $C.@InputBoxBackground;
+    Padding: (Horizontal: 15, Vertical: 10);
+    Anchor: (Height: 65);
+
+    Group {
+      FlexWeight: 1;
+      LayoutMode: Top;
+      Padding: (Top: 5);
+
+      Label #Line1 {
+        Text: "ID: test";
+        Anchor: (Height: 20);
+        Style: (FontSize: 16, TextColor: #ffffff, RenderBold: true, VerticalAlignment: Center);
+      }
+
+      Label #Line2 {
+        Text: "Details...";
+        Anchor: (Height: 18);
+        Style: (FontSize: 12, TextColor: #96a9be, VerticalAlignment: Center);
+      }
+    }
+
+    Group {
+      Anchor: (Width: 170);
+      LayoutMode: Center;
+
+      $C.@TextButton #TeleportButton {
+        Text: "Teleport";
+        Anchor: (Width: 160, Height: 36);
+      }
+    }
+  }
+}

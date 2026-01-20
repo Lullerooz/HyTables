@@ -1,0 +1,41 @@
+$C = "../Common.ui";
+
+Group {
+  LayoutMode: Top;
+  Padding: (Bottom: 10);
+
+  Group {
+    LayoutMode: Left;
+    Background: $C.@InputBoxBackground;
+    Padding: (Horizontal: 15, Vertical: 10);
+    Anchor: (Height: 70);
+
+    Group {
+      FlexWeight: 1;
+      LayoutMode: Top;
+      Padding: (Top: 5);
+
+      Label #TierName {
+        Text: "RTP Tier";
+        Anchor: (Height: 22);
+        Style: (FontSize: 18, TextColor: #aaaaaa, RenderBold: true, VerticalAlignment: Center);
+      }
+
+      Label #TierRange {
+        Text: "Range info...";
+        Anchor: (Height: 18);
+        Style: (FontSize: 13, TextColor: #555555, VerticalAlignment: Center);
+      }
+    }
+
+    Group {
+      Anchor: (Width: 170);
+      LayoutMode: Center;
+
+      $C.@SecondaryTextButton #TeleportButton {
+        Text: "Locked";
+        Anchor: (Width: 160, Height: 36);
+      }
+    }
+  }
+}

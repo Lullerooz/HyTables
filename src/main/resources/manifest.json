@@ -1,0 +1,12 @@
+{
+  "Group": "dev.xqedii",
+  "Name": "XqediiCore",
+  "Version": "1.0.0",
+  "Description": "Xqedii Setups plugin",
+  "Main": "dev.xqedii.xqediicore.XqediiCore",
+  "IncludesAssetPack": true,
+  "Dependencies": {
+    "Hytale:ServerManager": ">=1.0.0",
+    "Hytale:ProjectileModule": ">=1.0.0"
+  }
+}
